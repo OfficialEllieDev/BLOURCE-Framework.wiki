@@ -58,6 +58,6 @@ The Blource_Main module is quite complex, and contains many functions.
 
 `BLOURCE:PlaySound(<SoundName:string?>,<Type:number?>,<Part:BasePart?>)`
 
-This function allows you to directly play a sound located within `BLOURCE.GameResources.Sounds`. `Type` indicates how the sound will play, `1` will indicate that the sound will have to play globally (`game:GetService("SoundService")`)
+This function allows you to directly play a sound located within `BLOURCE.GameResources.Sounds`. `Type` indicates how the sound will play, `1` will indicate that the sound will have to play globally (`game:GetService("SoundService")`), and `2` will indicate that the sound will be played within the `Part` value. If the sound `SoundName` does not exist at all, it will play the sound `BLOURCE.GameResources.Sounds.vc_error`
 
 This function can also be ran ingame by running the command `playsound` into the devconsole.
