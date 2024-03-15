@@ -16,13 +16,13 @@ The content of BLOURCE should appear in your Roblox place under the Client modul
 
 Once done, transfer all the instances (which means "Blource_Main" and the "Resource" folder) onto the ReplicatedStorage root.
 
-### USING ROBLOX'S PROPRIETARY FILE FORMATS
+## USING ROBLOX'S PROPRIETARY FILE FORMATS
 
-## Using the RBXL file
+### Using the RBXL file
 
 Just download the file and open it with Roblox Studio. Save it under Roblox's servers if you wish to. The BLOURCE Framework should be ready to run.
 
-## Using the RBXM file
+### Using the RBXM file
 
 The best way to add the BLOURCE Framework to your existing project.
 
