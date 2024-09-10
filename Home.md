@@ -1,1 +1,1 @@
-Welcome to the BLOURCE-Framework wiki!
+print("hi mom")
